@@ -25,6 +25,7 @@ printf("too low! try again.\n");
 printf("\ncongratulation! you guessed it!\n");
   printf("number of attempts: %d\n",attempts);
 }
+}
   while(guess!=secret);
   return 0;
 }
