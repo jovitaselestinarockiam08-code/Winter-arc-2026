@@ -1,20 +1,16 @@
-# Number Guessing Game
+# Winter Arc 2026
 
-## About the project
- This is a simple Number Guessing Game developed using c programming.
- The computer generates a random number between 1 to 100. The  user has to guess the correct number.
-
+## student marks calculator (python)
+ This program accepts a student's name and marks in five subjects. It calculates the total, average and  grade.
+ 
  ##Features
-  - Random number generation
-  - Higher and lower hints
-  - Counts the number of attempts
-  - Display a success message
+  - Accepts marks for five subjects.
+  - Calculates total marks
+  - calculates average marks.
+  - Display the final grade.
     
 ## Programming Language
-c
+python
 
 ## how to Run
- 1. Open the c program in a c compiler.
- 2. Compile and run the program.
- 3. Enter your guess.
- 4. Continue unitl you find the correct number.
+  python marks.py
